@@ -1,0 +1,33 @@
+import subprocess
+import json
+import yaml
+import sys
+import os
+import mlflow
+
+if sys.platform == 'win32':
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+        sys.stderr.reconfigure(encoding='utf-8')
+    except Exception:
+        pass
+
+BINOME = sys.argv[1] if len(sys.argv) > 1 else 'binome-aymen'
+P = yaml.safe_load(open('params.yaml'))
+
+tracking_uri = os.environ.get('MLFLOW_TRACKING_URI', 'http://127.0.0.1:5000')
+mlflow.set_tracking_uri(tracking_uri)
+mlflow.set_experiment('defi-tp2')
+
+with mlflow.start_run(run_name=BINOME):
+    for etape in ['preparer', 'entrainer', 'evaluer', 'mesurer']:
+        subprocess.run([sys.executable, f'src/{etape}.py'], check=True)
+    mets = json.load(open('reports/metrics.json'))
+    mes = json.load(open('reports/mesures.json'))
+    ok = (mes['taille_mo'] <= P['defi']['taille_max_mo']
+          and mes['latence_ms'] <= P['defi']['latence_max_ms'])
+    mlflow.log_params(P['entrainement'])
+    mlflow.log_metrics({**mets, **mes})
+    mlflow.set_tags({'binome': BINOME, 'contraintes': 'ok' if ok else 'hors-contraintes'})
+    print(f"{BINOME} : F1 {mets['f1']} | {mes['taille_mo']} Mo | {mes['latence_ms']} ms"
+          f" | contraintes {'OK' if ok else 'NON respectees'}")
