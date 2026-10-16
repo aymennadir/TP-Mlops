@@ -1,0 +1,20 @@
+> dvc status
+data\transactions.csv.dvc:
+	changed outs:
+		modified:           data\transactions.csv
+> dvc add
+
+To track the changes with git, run:
+
+	git add 'data\transactions.csv.dvc'
+
+To enable auto staging, run:
+
+	dvc config core.autostage true
+outs:
+- md5: 21e203794a21e494f757ce4d886c6265
+  size: 86374
+  hash: md5
+  path: transactions.csv
+> dvc push
+1 file pushed

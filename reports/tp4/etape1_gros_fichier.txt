@@ -1,0 +1,8 @@
+> taille .git avant
+0.1 Mo
+> taille data/gros.csv
+32.8 Mo
+> taille .git apres commit
+13.2 Mo
+> taille .git apres reset + suppression
+13.2 Mo

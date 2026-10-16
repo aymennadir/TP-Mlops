@@ -1,0 +1,10 @@
+> git checkout v1; dvc checkout
+M       data\transactions.csv
+montant,anciennete,freq_24h,nuit,fraude
+493.42,4,3,0,0
+cf9f6f86c141e7df32c61715c493483f *data/transactions.csv
+> git checkout master; dvc checkout
+M       data\transactions.csv
+montant,anciennete,freq_24h,nuit,fraude
+641.45,4,3,0,0
+21e203794a21e494f757ce4d886c6265 *data/transactions.csv

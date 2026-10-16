@@ -1,0 +1,19 @@
+> dvc exp show --only-changed --drop Created
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+  Experiment                       f1   precision   recall   entrainement.n_estimators   entrainement.max_depth   models\model.pkl                  
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+  workspace                    0.8626      0.8828   0.8433   60                          16                       cc2de8c746b5e5d1ae8d4076677029e8  
+  master                       0.8259      0.9027   0.7612   60                          6                        7f24dc09368fae7584e3b2960fb19a31  
+  ├── 07185a5 [depth16]        0.8626      0.8828   0.8433   60                          16                       cc2de8c746b5e5d1ae8d4076677029e8  
+  ├── fda4c28 [n600-depth20]   0.8593       0.876   0.8433   600                         20                       7a918c34f06618ec345d3123cc718c36  
+  └── 6567efa [depth8]         0.8638      0.9024   0.8284   60                          8                        8e375159cd8c610107d398f0b006cda2  
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+> dvc metrics diff HEAD
+Path                  Metric     HEAD    workspace    Change
+reports\metrics.json  f1         0.8259  0.8626       0.0367
+reports\metrics.json  precision  0.9027  0.8828       -0.0199
+reports\metrics.json  recall     0.7612  0.8433       0.0821
+> git log (aucun commit cree par dvc exp)
+923a796 pipeline: dvc.yaml en trois etapes (max_depth=6)
+52c8690 data: jeu de donnees v2
+9a4bef7 chore: stockage distant DVC (C:\dvcstore)
