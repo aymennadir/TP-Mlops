@@ -16,29 +16,6 @@ outs:
   hash: md5
   path: transactions.csv
 > taille pointeur : 102 octets
-On branch master
-Changes not staged for commit:
-  (use "git add <file>..." to update what will be committed)
-  (use "git restore <file>..." to discard changes in working directory)
-	modified:   reports/confusion.png
-
-Untracked files:
-  (use "git add <file>..." to include in what will be committed)
-	COMPTE_RENDU_TP3.md
-	README.md
-	TP04-versioning-donnees-DVC-Windows.pdf
-	mlflow_avant_cr.db
-	ref-des-medicaments-cnops-2014 1.xlsx
-	reports/curl_invalide.txt
-	reports/curl_valide.txt
-	reports/importances.json
-	reports/tp4/
-	src/alias.py
-	src/registre.py
-	src/retour_arriere.py
-	src/train_complet.py
-
-no changes added to commit (use "git add" and/or "git commit -a")
 (pointeur deja commite)
 > dvc push
 1 file pushed
