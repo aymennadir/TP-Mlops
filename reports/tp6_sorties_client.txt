@@ -1,0 +1,15 @@
+=== Port 8100 : H2O (fraude-h2o@production, Stacked Ensemble) ===
+reponse : 200 {'predictions': [{'predict': 1, 'p0': 1.2088511188834694e-05, 'p1': 0.9999879114888112}]}
+serie 1 : mediane 58.4 ms | p95 269.9 ms
+serie 2 : mediane 58.5 ms | p95 272.7 ms
+serie 3 : mediane 57.7 ms | p95 269.6 ms
+(premiere mesure de la seance, serveur froid : mediane 270.2 ms | p95 495.6 ms)
+
+=== Port 8101 : FLAML (fraude-flaml@production, LightGBM) ===
+reponse : 200 {'predictions': [1]}
+serie 1 : mediane 7.6 ms | p95 9.5 ms
+serie 2 : mediane 7.7 ms | p95 9.5 ms
+serie 3 : mediane 8.6 ms | p95 10.4 ms
+
+=== Etape 7 : redemarrage du serveur H2O ===
+A COMPLETER : coller ici l'erreur renvoyee par le port 8100 apres Ctrl+C / relance de H2O.

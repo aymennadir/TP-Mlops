@@ -7,3 +7,8 @@ mlflow.db
 models/*.pkl
 data/prepare/
 data/transactions_corrompu.csv
+mlflow_avant_cr.db
+.pytest_cache/
+*.tar
+data/transactions_fuite.csv
+ref-des-medicaments-cnops-2014 1.xlsx

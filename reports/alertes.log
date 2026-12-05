@@ -1,0 +1,6 @@
+2026-10-30T10:41:53.207Z ALERTE service du modele indisponible : RequestError: connect ECONNREFUSED 127.0.0.1:8101
+2026-10-30T10:42:03.219Z ALERTE service du modele indisponible : RequestError: connect ECONNREFUSED 127.0.0.1:8101
+2026-10-30T10:42:13.228Z ALERTE service du modele indisponible : RequestError: connect ECONNREFUSED 127.0.0.1:8101
+2026-10-30T10:42:23.233Z ALERTE service du modele indisponible : RequestError: connect ECONNREFUSED 127.0.0.1:8101
+2026-10-30T10:42:33.242Z ALERTE service du modele indisponible : RequestError: connect ECONNREFUSED 127.0.0.1:8101
+2026-10-30T10:42:43.249Z ALERTE service du modele indisponible : RequestError: connect ECONNREFUSED 127.0.0.1:8101

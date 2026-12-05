@@ -1,0 +1,8 @@
+$ curl -X POST http://127.0.0.1:8000/invocations -H 'Content-Type: application/json' -d '{"dataframe_records": [{"montant": 8500, "anciennete": 3, "freq_24h": 9, "nuit": 1}]}'
+{"predictions": [1]}
+[HTTP 200]
+
+$ curl -X POST http://127.0.0.1:8000/invocations -H 'Content-Type: application/json' -d '{"dataframe_records": [{"montant": 8500.0, "anciennete": 3, "freq_24h": 9, "nuit": 1}]}'
+{"predictions": [1]}
+[HTTP 200]
+
